@@ -1,10 +1,10 @@
-torch>=2.0.0
-diffusers>=0.24.0
-transformers>=4.30.0
-accelerate>=0.20.0
-gradio==4.21.0
-huggingface-hub==0.20.3
+torch==2.3.0
+diffusers==0.30.2
+transformers==4.42.4
+accelerate==0.31.0
+huggingface-hub==0.23.4
+gradio==4.31.5
 invisible-watermark>=0.2.0
 opencv-python-headless>=4.7.0
 Pillow>=9.0.0
-xformers>=0.0.20
+xformers>=0.0.26  # optional, but works with torch 2.3
