@@ -2,8 +2,8 @@ torch>=2.0.0
 diffusers>=0.24.0
 transformers>=4.30.0
 accelerate>=0.20.0
-gradio>=4.0.0
+gradio==4.21.0                    # Pin this
 invisible-watermark>=0.2.0
 opencv-python-headless>=4.7.0
 Pillow>=9.0.0
-xformers>=0.0.20  # optional, for memory efficiency on GPU
+xformers>=0.0.20
