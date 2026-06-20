@@ -5,10 +5,10 @@ colorFrom: purple
 colorTo: blue
 sdk: gradio
 sdk_version: 4.21.0
+python_version: "3.10"          # <-- ADD THIS LINE
 app_file: app.py
 pinned: false
 ---
-
 
 # 🎨 Diffusion Image Generation Pipeline + Invisible Watermarking
 
