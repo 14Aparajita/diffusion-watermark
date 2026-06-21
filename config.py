@@ -1,9 +1,10 @@
 # config.py
-MODEL_ID = "runwayml/stable-diffusion-v1-5"   # or "stabilityai/stable-diffusion-2-1"
-DEVICE = "cuda"  # change to "cpu" if you don't have a GPU
-WATERMARK_SECRET = "my-secret-key"           # used for watermark embedding
-WATERMARK_ALPHA = 0.05                       # embedding strength (0.0–1.0)
+import torch
+MODEL_ID = "runwayml/stable-diffusion-v1-5"
+DEVICE = "cuda" if torch.cuda.is_available() else "cpu"   # <-- auto‑detect
+WATERMARK_SECRET = "my-secret-key"
+WATERMARK_ALPHA = 0.05
 SAFETY_CHECKER_ENABLED = True
 DEFAULT_NUM_INFERENCE_STEPS = 30
 DEFAULT_GUIDANCE_SCALE = 7.5
-DEFAULT_SEED = -1  # -1 means random
+DEFAULT_SEED = -1
