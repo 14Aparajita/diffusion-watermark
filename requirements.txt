@@ -4,9 +4,12 @@ diffusers>=0.21.0
 accelerate
 Pillow
 numpy
-huggingface_hub>=0.24,<1.0
+huggingface_hub==0.31.1
 safetensors
 scipy
 opencv-python-headless>=4.8.0
 invisible-watermark==0.2.0
 audioop-lts; python_version>='3.13'
+starlette<1.0
+fastapi<1.0
+jinja2<3.2

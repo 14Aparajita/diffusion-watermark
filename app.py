@@ -133,4 +133,4 @@ with gr.Blocks(title="Diffusion + Watermark", theme=gr.themes.Soft()) as demo:
     """)
 
 if __name__ == "__main__":
-    demo.launch(share=False, server_name="0.0.0.0")
+    demo.launch()
