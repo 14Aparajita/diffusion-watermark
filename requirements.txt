@@ -7,3 +7,4 @@ numpy
 huggingface_hub>=0.24,<1.0
 safetensors
 scipy
+audioop-lts; python_version>='3.13'
