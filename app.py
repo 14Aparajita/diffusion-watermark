@@ -7,6 +7,34 @@ from content_filter import check_safety
 from watermark import embed_watermark, extract_watermark
 from utils import generate_seed, save_image_with_metadata
 
+# --- Workaround for gradio_client bool-schema crash in get_api_info() ---
+import gradio_client.utils as _gcu
+
+if hasattr(_gcu, "_json_schema_to_python_type"):
+    _orig_json_to_pytype = _gcu._json_schema_to_python_type
+    def _safe_json_to_pytype(schema, defs=None):
+        if isinstance(schema, bool):
+            return "Any"
+        return _orig_json_to_pytype(schema, defs)
+    _gcu._json_schema_to_python_type = _safe_json_to_pytype
+
+if hasattr(_gcu, "get_type"):
+    _orig_get_type = _gcu.get_type
+    def _safe_get_type(schema):
+        if not isinstance(schema, dict):
+            return "Any"
+        return _orig_get_type(schema)
+    _gcu.get_type = _safe_get_type
+
+if hasattr(_gcu, "get_desc"):
+    _orig_get_desc = _gcu.get_desc
+    def _safe_get_desc(schema):
+        if not isinstance(schema, dict):
+            return ""
+        return _orig_get_desc(schema)
+    _gcu.get_desc = _safe_get_desc
+# --- End workaround ---
+
 generator = DiffusionGenerator()
 
 
