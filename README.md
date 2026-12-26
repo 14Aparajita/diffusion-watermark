@@ -1,3 +1,15 @@
+---
+title: Diffusion Watermark
+emoji: 🎨
+colorFrom: purple
+colorTo: blue
+sdk: gradio
+sdk_version: 4.21.0
+python_version: "3.10"          # <-- ADD THIS LINE
+app_file: app.py
+pinned: false
+---
+
 # 🎨 Diffusion Image Generation Pipeline + Invisible Watermarking
 
 [![Hugging Face Spaces](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Spaces-blue)](https://huggingface.co/spaces/14Aparajita/diffusion-watermark)
