@@ -4,7 +4,6 @@ diffusers>=0.21.0
 accelerate
 Pillow
 numpy
-gradio>=5.0
-huggingface_hub>=0.24,<0.30
+huggingface_hub>=0.24,<1.0
 safetensors
 scipy

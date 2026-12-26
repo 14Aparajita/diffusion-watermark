@@ -1,11 +1,10 @@
 ---
 title: Diffusion Watermark
 emoji: 🎨
-colorFrom: purple
-colorTo: blue
+colorFrom: blue
+colorTo: green
 sdk: gradio
 sdk_version: 4.21.0
-python_version: "3.10"          # <-- ADD THIS LINE
 app_file: app.py
 pinned: false
 ---
