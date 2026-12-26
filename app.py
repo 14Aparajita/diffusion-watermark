@@ -99,7 +99,7 @@ with gr.Blocks(title="Diffusion + Watermark", theme=gr.themes.Soft()) as demo:
             prompt_input = gr.Textbox(label="Prompt", placeholder="A cat wearing a hat", lines=2)
             negative_input = gr.Textbox(label="Negative Prompt (optional)", placeholder="blurry, ugly", lines=1)
             with gr.Row():
-                num_steps = gr.Slider(10, 50, value=30, step=1, label="Steps")
+                num_steps = gr.Slider(10, 50, value=20, step=1, label="Steps")
                 guidance = gr.Slider(1, 15, value=7.5, step=0.5, label="Guidance Scale")
             seed_input = gr.Number(value=-1, label="Seed (-1 for random)", precision=0)
             watermark_check = gr.Checkbox(label="Embed Watermark", value=True)
@@ -133,4 +133,4 @@ with gr.Blocks(title="Diffusion + Watermark", theme=gr.themes.Soft()) as demo:
     """)
 
 if __name__ == "__main__":
-    demo.launch()
+    demo.launch() 
