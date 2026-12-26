@@ -7,4 +7,5 @@ numpy
 huggingface_hub>=0.24,<1.0
 safetensors
 scipy
+opencv-python-headless>=4.8.0
 audioop-lts; python_version>='3.13'
